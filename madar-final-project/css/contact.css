@@ -1,0 +1,127 @@
+.contact-grid,
+.faq-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--grid-gap);
+}
+
+.contact-card {
+  display: grid;
+  justify-items: start;
+  gap: var(--space-3);
+}
+
+.contact-icon {
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  border-radius: var(--radius-md);
+  background-color: var(--color-primary-soft);
+  color: var(--color-primary);
+  font-size: 24px;
+}
+
+.contact-title {
+  font-size: 24px;
+}
+
+.contact-text {
+  color: var(--color-muted);
+}
+
+.contact-link {
+  max-width: 100%;
+  color: var(--color-primary);
+  font-size: 18px;
+  font-weight: var(--weight-bold);
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+
+.faq-item h3 {
+  margin-bottom: var(--space-3);
+  font-size: 18px;
+}
+
+.faq-item p {
+  color: var(--color-muted);
+  font-size: 14px;
+}
+
+.notice-area {
+  position: relative;
+  height: 220px;
+  margin-bottom: var(--space-6);
+}
+
+.notice {
+  position: absolute;
+  width: 440px;
+  max-width: calc(100% - var(--space-5));
+  padding: var(--card-padding);
+  border-radius: var(--radius-card);
+}
+
+.notice-back {
+  top: var(--space-5);
+  inset-inline-start: var(--space-5);
+  z-index: 1;
+  height: 190px;
+  padding-top: 132px;
+  background-color: var(--color-primary-soft);
+  font-size: var(--font-size-xs);
+}
+
+.notice-label {
+  display: block;
+}
+
+.notice-front {
+  top: 0;
+  inset-inline-start: 0;
+  z-index: 2;
+  min-height: 150px;
+  border: 1px solid var(--color-border);
+  background-color: var(--color-surface);
+  box-shadow: var(--shadow);
+}
+
+.notice-title {
+  margin-top: 10px;
+  margin-bottom: 6px;
+  font-size: var(--h3-size);
+  line-height: 1.5;
+}
+
+.notice-text {
+  font-size: var(--font-size-sm);
+}
+
+.contact-link:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 639px) {
+  .contact-grid,
+  .faq-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .contact-link {
+    font-size: 16px;
+  }
+
+  .notice-area {
+    height: 250px;
+  }
+
+  .notice-back {
+    height: 218px;
+    padding-top: 150px;
+  }
+
+  .notice-front {
+    min-height: 175px;
+  }
+}

@@ -1,0 +1,46 @@
+.lesson-card {
+  padding: var(--space-4);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  background-color: var(--color-surface);
+}
+
+.target-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+.target-link {
+  display: block;
+  padding: 7px 10px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  background-color: var(--color-surface);
+  color: var(--color-primary);
+  font-size: var(--font-size-xs);
+  text-decoration: none;
+}
+
+.target-link:hover {
+  background-color: var(--color-primary-soft);
+}
+
+.target-link:focus-visible {
+  outline-offset: 2px;
+}
+
+@media (max-width: 400px) {
+  .lesson-card {
+    padding: var(--space-3);
+  }
+
+  .target-links {
+    gap: 6px;
+  }
+
+  .target-link {
+    padding: 6px var(--space-2);
+    font-size: 11px;
+  }
+}

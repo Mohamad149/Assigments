@@ -1,0 +1,153 @@
+.schedule-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 320px;
+  gap: var(--space-6);
+  align-items: start;
+}
+
+.agenda-box {
+  height: 440px;
+  overflow: auto;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-card);
+  background-color: var(--color-surface);
+}
+
+.agenda-title {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  padding: 20px var(--space-5);
+  background-color: var(--color-dark);
+  color: var(--color-white);
+}
+
+.agenda-title h2 {
+  font-size: 20px;
+}
+
+.agenda-item {
+  display: grid;
+  grid-template-columns: 88px minmax(0, 1fr);
+  gap: 20px;
+  padding: var(--space-5);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.agenda-time {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  color: var(--color-primary);
+  font-weight: var(--weight-bold);
+}
+
+.agenda-day {
+  font-size: 14px;
+}
+
+.agenda-hour {
+  font-size: 20px;
+}
+
+.agenda-name {
+  margin-block: var(--space-2);
+  font-size: 18px;
+}
+
+.agenda-text {
+  color: var(--color-muted);
+  font-size: var(--font-size-sm);
+}
+
+.agenda-link {
+  font-size: var(--font-size-sm);
+}
+
+.reminder h2 {
+  margin-block: var(--space-3);
+}
+
+.reminder-text {
+  color: var(--color-muted);
+}
+
+.reminder-link {
+  display: block;
+  margin-top: var(--space-4);
+  color: var(--color-primary);
+  font-size: var(--font-size-sm);
+  text-align: center;
+  text-decoration: none;
+}
+
+.table-scroll {
+  overflow-x: auto;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-card);
+  background-color: var(--color-surface);
+}
+
+.schedule-table {
+  width: 100%;
+  min-width: 760px;
+  font-size: 14px;
+}
+
+.schedule-table caption {
+  padding: var(--space-4) 20px;
+  color: var(--color-muted);
+  font-size: var(--font-size-sm);
+  text-align: start;
+}
+
+.schedule-table th,
+.schedule-table td {
+  padding: var(--space-4) 20px;
+  border-top: 1px solid var(--color-border);
+  text-align: start;
+}
+
+.schedule-table thead th {
+  background-color: var(--color-primary-soft);
+  color: var(--color-primary);
+}
+
+.reminder-link:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 1023px) {
+  .schedule-layout {
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--space-5);
+  }
+}
+
+@media (max-width: 639px) {
+  .agenda-box {
+    height: 400px;
+  }
+
+  .agenda-title {
+    padding: var(--space-4);
+  }
+
+  .agenda-title h2 {
+    font-size: 18px;
+  }
+
+  .agenda-item {
+    grid-template-columns: 68px minmax(0, 1fr);
+    gap: var(--space-3);
+    padding: 20px;
+  }
+
+  .agenda-name {
+    font-size: 16px;
+  }
+}
